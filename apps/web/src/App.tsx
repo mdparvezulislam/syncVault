@@ -679,6 +679,9 @@ export function App() {
             Client-side cryptography powered by Web Crypto API (PBKDF2-SHA256 + HKDF + AES-256-GCM).
             No analytics, no tracking, no plaintext server storage.
           </p>
+          <p style={{ margin: '10px 0 0', fontSize: 11, color: 'var(--sv-text-subtle)', textAlign: 'center' }}>
+            Open Source · Developed by <strong style={{ color: 'var(--sv-text)' }}>Porjukti Labs</strong>
+          </p>
         </section>
       </main>
     );
@@ -749,10 +752,13 @@ export function App() {
           ))}
         </nav>
 
-        <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 6 }}>
+        <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 8 }}>
           <button type="button" className="sv-btn" onClick={handleLock}>
             <Lock size={14} /> Lock Vault
           </button>
+          <div style={{ fontSize: 11, color: 'var(--sv-text-subtle)', textAlign: 'center' }}>
+            Developed by <strong style={{ color: 'var(--sv-text-muted)' }}>Porjukti Labs</strong>
+          </div>
         </div>
       </aside>
 

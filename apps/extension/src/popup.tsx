@@ -166,6 +166,17 @@ function PopupApp() {
         requested on install. Use the SyncVault Web Vault for full vault management, Password Merge
         Wizard, Bookmarks, Health Audit, QR Pairing, and encrypted backups.
       </section>
+
+      <footer
+        style={{
+          fontSize: 11,
+          color: '#64748B',
+          textAlign: 'center',
+          paddingTop: 2,
+        }}
+      >
+        Open Source · Developed by <strong style={{ color: '#0F172A' }}>Porjukti Labs</strong>
+      </footer>
     </main>
   );
 }
