@@ -2,7 +2,7 @@
 
 > **Purpose:** Machine- and human-readable complete technical map of every package, module, exported function, data contract, cryptographic flow, merge algorithm, API endpoint, and UI workflow in SyncVault.
 >
-> **Developed by:** Porjukti Labs · **License:** Apache-2.0 · **Package Manager:** `pnpm` workspaces (`Node >= 22`)
+> **Developed by:** [Projukti Labs](https://projuktilabs.tech/) · **License:** Apache-2.0 · **Package Manager:** `pnpm` workspaces (`Node >= 22`)
 
 ---
 

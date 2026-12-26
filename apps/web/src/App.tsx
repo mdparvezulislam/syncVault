@@ -680,7 +680,10 @@ export function App() {
             No analytics, no tracking, no plaintext server storage.
           </p>
           <p style={{ margin: '10px 0 0', fontSize: 11, color: 'var(--sv-text-subtle)', textAlign: 'center' }}>
-            Open Source · Developed by <strong style={{ color: 'var(--sv-text)' }}>Porjukti Labs</strong>
+            Open Source · Developed by{' '}
+            <a href="https://projuktilabs.tech/" target="_blank" rel="noreferrer" style={{ color: 'var(--sv-accent)', fontWeight: 600, textDecoration: 'none' }}>
+              Projukti Labs
+            </a>
           </p>
         </section>
       </main>
@@ -757,7 +760,10 @@ export function App() {
             <Lock size={14} /> Lock Vault
           </button>
           <div style={{ fontSize: 11, color: 'var(--sv-text-subtle)', textAlign: 'center' }}>
-            Developed by <strong style={{ color: 'var(--sv-text-muted)' }}>Porjukti Labs</strong>
+            Developed by{' '}
+            <a href="https://projuktilabs.tech/" target="_blank" rel="noreferrer" style={{ color: 'var(--sv-accent)', fontWeight: 600, textDecoration: 'none' }}>
+              Projukti Labs
+            </a>
           </div>
         </div>
       </aside>

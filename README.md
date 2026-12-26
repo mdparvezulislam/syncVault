@@ -2,7 +2,7 @@
 
 > Local-first, end-to-end encrypted password manager, bookmark library, and cross-browser sync ecosystem.
 >
-> **Open source · Developed by [Porjukti Labs](https://github.com/porjuktilabs)**
+> **Open source · Developed by [Projukti Labs](https://projuktilabs.tech/)**
 
 SyncVault keeps your logins, 2FA TOTP codes, secure notes, and bookmarks encrypted on your device using Web Crypto (`AES-256-GCM` + `PBKDF2-SHA256` + `HKDF`). The sync server stores only opaque ciphertext envelopes and minimum operational metadata.
 
@@ -100,4 +100,4 @@ docs/
 
 Licensed under the [Apache License 2.0](LICENSE).
 
-Developed & maintained by **Porjukti Labs**.
+Developed & maintained by **[Projukti Labs](https://projuktilabs.tech/)**.

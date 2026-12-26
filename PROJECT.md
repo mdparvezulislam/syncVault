@@ -1,7 +1,7 @@
 # SyncVault — Project State & Architecture Contract
 
 > Working name: **SyncVault** (verify trademark/domain availability before public launch)
-> Developed by: **Porjukti Labs**
+> Developed by: **[Projukti Labs](https://projuktilabs.tech/)**
 > Status: **Open-Source Publish Ready (MVP) — Phase 7 Complete**
 > License: **Apache-2.0** (`LICENSE`)
 > AI / Developer A–Z Reference: [`docs/AI-REFERENCE.md`](docs/AI-REFERENCE.md)

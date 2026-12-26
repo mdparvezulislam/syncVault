@@ -1,6 +1,6 @@
 # Contributing to SyncVault
 
-Thank you for contributing to SyncVault, an open-source project by **Porjukti Labs**.
+Thank you for contributing to SyncVault, an open-source project by **[Projukti Labs](https://projuktilabs.tech/)**.
 
 ## Getting Started
 1. Fork and clone the repository.
