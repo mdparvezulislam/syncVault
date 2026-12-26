@@ -1,0 +1,9 @@
+name = "syncvault-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Local development placeholder only — never deploy without explicit owner approval
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "syncvault-db"
+# database_id = "REPLACE_WITH_D1_ID"

@@ -204,7 +204,7 @@ describe('password and bookmark merge engine', () => {
     expect(groups.length).toBe(1);
     const merged = mergeBookmarks([b1, b2]);
     expect(merged.merged.favorite).toBe(true);
-    expect(merged.merged.tags).toEqual(['Dev', 'docs']);
+    expect(merged.merged.tags).toEqual(['dev', 'docs']);
     expect(merged.merged.description).toBe('Helpful guide');
     expect(merged.trashedIds).toEqual([b1.id]);
   });

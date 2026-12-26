@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "SyncVault — Password & Bookmark Vault",
+  "version": "0.1.0",
+  "description": "Local-first, end-to-end encrypted password manager, bookmark library, and cross-browser sync.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "alarms",
+    "sidePanel"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SyncVault"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}

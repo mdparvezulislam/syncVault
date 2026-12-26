@@ -46,7 +46,7 @@ export interface PasswordStrength {
 }
 
 function getCrypto(): Crypto {
-  if (typeof globalThis.crypto !== 'undefined' && globalThis.crypto.getRandomValues) {
+  if (typeof globalThis.crypto !== 'undefined' && typeof globalThis.crypto.getRandomValues === 'function') {
     return globalThis.crypto;
   }
   throw new Error('CSPRNG (crypto.getRandomValues) is unavailable in this environment');
