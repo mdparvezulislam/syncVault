@@ -1,0 +1,27 @@
+{
+  "name": "syncvault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first, end-to-end encrypted password manager, bookmark sync, and cross-browser device ecosystem",
+  "packageManager": "pnpm@11.17.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @syncvault/web dev",
+    "dev:ext": "pnpm --filter @syncvault/extension dev",
+    "dev:api": "pnpm --filter @syncvault/api dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}
