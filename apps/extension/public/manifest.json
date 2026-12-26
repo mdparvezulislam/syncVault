@@ -1,14 +1,26 @@
 {
   "manifest_version": 3,
   "name": "SyncVault — Password & Bookmark Vault",
-  "version": "0.1.0",
-  "description": "Local-first, end-to-end encrypted password manager, bookmark library, and cross-browser sync.",
+  "version": "0.5.0",
+  "description": "Local-first, end-to-end encrypted password manager with inline autofill, merge engine, and bookmark sync. Developed by Projukti Labs.",
   "permissions": [
     "storage",
     "activeTab",
     "scripting",
     "alarms",
-    "sidePanel"
+    "sidePanel",
+    "bookmarks"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://localhost/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://localhost/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
   ],
   "action": {
     "default_popup": "popup.html",
